@@ -901,10 +901,10 @@
     lblPppHasEntity: "비상장 법인(Pty Ltd) · 가족신탁(Family Trust) · SMSF 지분 가치 다툼이 있음 (FAM-PPP para 3.3 제외)",
     m2ResultHeading: "한·호 통합 자산 풀(s 71B · s 90RI · WA Part 5A) & 매칭된 실제 FCFCOA 판결 분포",
     matchedCasesHeading: "선택한 조건과 매칭된 연방순회·가족법원(FCFCOA) 공개 판결문 샘플",
-    m3Title: "3. 양육권(아동 안전 최우선 s 60CC) & 자녀 귀국 · 워치리스트 진단",
+    m3Title: "3. 양육권(아동 안전 중심 s 60CC) & 자녀 귀국 · 워치리스트 진단",
     m3Desc: "2024년 공동친권 추정 폐지 이후의 양육권 기준과 상대 부모 동의 없는 자녀 출국 금지(s 65Y · 공항 워치리스트) 절차를 진단합니다.",
     m3FormHeading: "양육 환경 · 가정폭력 · 국외이주 계획 선택",
-    lblParSafety: "1. 가정폭력 · 아동 학대 · 강압적 통제 이력 유무 (s 60CC(2)(a) 최우선 요소)",
+    lblParSafety: "1. 가정폭력 · 아동 학대 · 강압적 통제 이력 유무 (s 60CC(2)(a) 핵심 고려사항)",
     optSelectPrompt: "-- 양육 안전 상황 선택 --",
     optParFvYes: "가정폭력·보호명령(DVO)·정서/경제적 통제 이력 있음",
     optParFvNo: "안전 위협 없음 (부모 간 합의로 양육 계획서 / Consent Orders 가능)",
@@ -981,7 +981,7 @@
     footerFamFaqLink: "호주 가족법 공식 실무 FAQ (faq.immispecialist.com/family) →",
     footerFaqLink: "호주이민 실무 FAQ (faq.immispecialist.com) →",
     famHubTitle: "5. 호주 가족법 · FCFCOA 41문항 실무 백과 (신청인 · 상대방 양방향 통합)",
-    famHubDesc: "한집 별거(s 49(2))·재산분할 4단계(s 79 / Shinohara [2025] FedCFamC1A 126)·2025년 6월 발효 법정 재산공개 의무(s 71B / s 90RI)·양육권 안전 최우선 원칙(s 60CC)·파트너 비자 별거 교차 41개 실무 문답을 검색하고 공식 FAQ 전문으로 바로 연결할 수 있습니다.",
+    famHubDesc: "한집 별거(s 49(2))·재산분할 4단계(s 79 / Shinohara [2025] FedCFamC1A 126)·2025년 6월 발효 법정 재산공개 의무(s 71B / s 90RI)·양육권 안전 중심 기준(s 60CC)·파트너 비자 별거 교차 41개 실무 문답을 검색하고 공식 FAQ 전문으로 바로 연결할 수 있습니다.",
     famHubCatAll: "전체 카테고리 (41문항)",
     famHubCatDivorce: "이혼 · 별거 · 사실혼",
     famHubCatProperty: "재산분할 · 배우자 부양",
@@ -1054,7 +1054,7 @@
     lblPppHasEntity: "Contested private company (Pty Ltd), discretionary trust, or SMSF valuation in dispute (Excluded under FAM-PPP para 3.3)",
     m2ResultHeading: "Worldwide Asset Pool (s 71B / s 90RI / WA Part 5A) & Matched FCFCOA Precedent Spectrum",
     matchedCasesHeading: "Published FCFCOA Property Settlement Judgments Matching Your Selection",
-    m3Title: "3. Parenting (s 60CC Safety Paramount) & Child Relocation / Watchlist",
+    m3Title: "3. Parenting (s 60CC Safety-focused) & Child Relocation / Watchlist",
     m3Desc: "Review post-2024 parenting reforms (repeal of equal shared responsibility presumption) and unilateral removal / AFP Airport Watchlist rules (s 65Y).",
     m3FormHeading: "Select Safety & International Relocation Scenario",
     lblParSafety: "1. History of Family Violence, Abuse or Coercive Control (s 60CC(2)(a))",
@@ -1742,7 +1742,7 @@
             ? (res.eligibleDivorceIso
                 ? '• <strong>이혼 신청 가능일 (12개월+1일 별거 · s 48):</strong> <strong>' + res.eligibleDivorceIso + '</strong> 이후 접수 가능 (FCFCOA 수수료 <strong>' + escapeHtml(liveFeeMetrics.divorceFee) + '</strong>)<br/>'
                 : '• <strong>이혼 신청 가능일 (s 48):</strong> 별거 시작일을 입력하면 12개월+1일 충족일을 산출합니다.<br/>')
-            : '• <strong>사실혼(De Facto) 관계 해소:</strong> 별도 이혼 신청 절차 없음 (' + (res.isWaDefacto ? 'FCA 1997 (WA) Part 5A' : 's 90SB') + ' 총 2년 동거 또는 공동 자녀·중대 기여 요건 확인)<br/>') +
+            : '• <strong>사실혼(De Facto) 관계 해소:</strong> 별도 이혼 신청 절차 없음 (' + (res.isWaDefacto ? 'FCA 1997 (WA) Part 5A' : 's 90SB') + ' 총 2년 동거·공동 자녀·중대 기여(심각한 부정의)·관계 등록 중 하나 확인)<br/>') +
           '• <strong>법원 접수 수수료 (FY2026–27):</strong> 합의 명령(Consent Orders) <strong>' + escapeHtml(liveFeeMetrics.consentOrdersFee) + '</strong> · 소송 개시 <strong>' + escapeHtml(liveFeeMetrics.initiatingFee) + '</strong>' +
           '</div>';
 
@@ -1805,7 +1805,7 @@
             ? (res.eligibleDivorceIso
                 ? '• <strong>Earliest Divorce Filing Date (s 48):</strong> <strong>' + res.eligibleDivorceIso + '</strong> (FCFCOA Divorce Fee <strong>' + escapeHtml(liveFeeMetrics.divorceFee) + '</strong>)<br/>'
                 : '• <strong>Earliest Divorce Filing Date (s 48):</strong> Enter separation date to compute 12m + 1d eligibility.<br/>')
-            : '• <strong>De Facto Relationship:</strong> No divorce filing required (subject to ' + (res.isWaDefacto ? 'FCA 1997 (WA) Part 5A' : 's 90SB') + ' 2-year or child gateway)<br/>') +
+            : '• <strong>De Facto Relationship:</strong> No divorce filing required (subject to ' + (res.isWaDefacto ? 'FCA 1997 (WA) Part 5A' : 's 90SB') + ' gateway: 2 years, child, substantial contribution + serious injustice, or registered relationship)<br/>') +
           '• <strong>Court Filing Fees (FY2026–27):</strong> Consent Orders <strong>' + escapeHtml(liveFeeMetrics.consentOrdersFee) + '</strong> · Initiating Application <strong>' + escapeHtml(liveFeeMetrics.initiatingFee) + '</strong>' +
           '</div>';
 
@@ -2079,8 +2079,8 @@
     var items = [];
     if (safety === "fv_present") {
       items.push(currentLang === "ko"
-        ? "<strong>아동·양육자 안전 최우선 원칙 (s 60CC(2)(a)):</strong> 2024년 5월 개정법 시행으로 균등 공동친권 추정이 폐지되었습니다. 가정폭력 위험이 해소되지 않은 상태에서는 막연한 기대만으로 무리한 공동 결정권이나 비감독 면접교섭을 강제하지 않습니다(<code>Gallagher & Day [2025] FedCFamC2F 36</code>)."
-        : "<strong>Safety Paramount Principle (s 60CC(2)(a)):</strong> Post-May 2024 reforms repealed equal shared parental responsibility; courts prioritize protection from family violence over speculative unsupervised contact (<code>Gallagher & Day [2025]</code>).");
+        ? "<strong>아동·양육자 안전 고려 (s 60CC(2)(a)):</strong> 2024년 5월 개정법 시행으로 균등 공동친권 추정이 폐지되었습니다. 가정폭력 위험이 해소되지 않은 상태에서는 막연한 기대만으로 무리한 공동 결정권이나 비감독 면접교섭을 강제하지 않습니다(<code>Gallagher & Day [2025] FedCFamC2F 36</code>)."
+        : "<strong>Safety consideration (s 60CC(2)(a)):</strong> The May 2024 reforms repealed the presumption of equal shared parental responsibility (former s 61DA); courts prioritize protection from family violence over speculative unsupervised contact (<code>Gallagher & Day [2025]</code>).");
     } else if (safety === "no_fv") {
       items.push(currentLang === "ko"
         ? "<strong>부모 간 합의 양육 명령 (Consent Orders) 권장:</strong> 안전 위협이 없는 경우 소송 대신 법원 구속력을 갖춘 양육 합의 명령(" + escapeHtml(liveFeeMetrics.consentOrdersFee) + ")으로 양육 일정·학업·여권 발급 및 해외여행 사전 서면 동의 조항을 명문화할 수 있습니다."
