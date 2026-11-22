@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T23:02:54Z",
+  "generated_at": "2026-11-22T22:05:43Z",
   "sources": [
     {
       "id": "fcfcoa-family-law-fees",
@@ -13,8 +13,8 @@
       "http_status": 200,
       "bytes": 90967,
       "method": "https-direct-live",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "ca05d60230aea06104d0d26905b5bf32f0c5537dc2aa5f10a6da72104bf69be3",
       "sha256_prefix": "ca05d60230aea061",
       "extracted_figures": [
@@ -38,8 +38,8 @@
       "http_status": 200,
       "bytes": 1393036,
       "method": "frl-legis-store-c101-C2025C00341",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "3a170b5cde2cbb91404dfa9bdbb483f63def8754d43a2b9be9cbc905a59f7973",
       "sha256_prefix": "3a170b5cde2cbb91",
       "extracted_figures": [
@@ -61,10 +61,10 @@
       "status": "verified_ok",
       "live_ok": true,
       "http_status": 200,
-      "bytes": 95580,
+      "bytes": 95576,
       "method": "https-direct-live",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "7e39ba74e0d6d58271e4347f0105940030cdfb900250c156dd65c375fcf8c5d1",
       "sha256_prefix": "7e39ba74e0d6d582",
       "extracted_figures": [
@@ -84,8 +84,8 @@
       "http_status": 200,
       "bytes": 1393036,
       "method": "frl-legis-store-c101-C2025C00341",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "3a170b5cde2cbb91404dfa9bdbb483f63def8754d43a2b9be9cbc905a59f7973",
       "sha256_prefix": "3a170b5cde2cbb91",
       "extracted_figures": [
@@ -109,8 +109,8 @@
       "http_status": 200,
       "bytes": 3581175,
       "method": "frl-legis-store-c291-F2026C01194",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "2fbcc5ba6182a19b2a890e5302d4f7c21fed5ed97c6e529969b6216b5aeda10a",
       "sha256_prefix": "2fbcc5ba6182a19b",
       "extracted_figures": [
@@ -134,8 +134,8 @@
       "http_status": 200,
       "bytes": 100853,
       "method": "https-direct-live",
-      "last_checked": "2026-11-17T23:02:54Z",
-      "last_good_at": "2026-11-17T23:02:54Z",
+      "last_checked": "2026-11-22T22:05:43Z",
+      "last_good_at": "2026-11-22T22:05:43Z",
       "sha256": "7bd108cd9af5160ee63702634a136600afa59d07f2ea0152caf3dfec27e41f0c",
       "sha256_prefix": "7bd108cd9af5160e",
       "extracted_figures": [
